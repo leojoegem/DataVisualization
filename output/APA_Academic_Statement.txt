@@ -1,0 +1,13 @@
+ACADEMIC STATEMENT (paste into Power BI text box)
+
+APA Statement
+Using binary logistic regression on customer-level mean ratings (N = 769), food quality was the only statistically significant multivariate predictor of Active versus Dormant status among four feedback categories, OR = 128.76, 95% CI [10.70, 1548.79], p < .001. Although the assignment brief describes the rating scale as 1 = Excellent to 5 = Poor, open-ended comments in the dataset indicate an inverted empirical coding (1 = Poor to 5 = Excellent); interpretations therefore treat higher scores as more favorable.
+
+Odds Ratio Interpretation
+An odds ratio of 128.76 means that for each one-point increase in food quality (holding service quality, price-to-value, and ambiance constant), the odds that a customer is Active rather than Dormant are about 129 times higher. The 95% confidence interval does not include 1.0, so the association is statistically significant. Equivalently, the odds of Dormant status multiply by approximately 0.008 for each one-point improvement in food quality.
+
+Business Analysis
+Food quality is the leading KPI linked to the lagging KPI of customer status. Active customers show higher mean food-quality ratings (≈ 3.72) than dormant customers (≈ 2.14). Operationally, protecting plate consistency, freshness, and recipe execution should be prioritized over ambiance or service initiatives when the goal is retaining Active customers. Service quality, price-to-value, and ambiance were significant in univariate models but not after simultaneous adjustment, suggesting they move together with food quality rather than adding independent explanatory power.
+
+Limitations
+First, predictor ratings are highly collinear (pairwise r ≈ .94–.97; VIF ≈ 14–28), which inflates coefficient uncertainty and produces a very wide odds-ratio confidence interval. Second, the analysis is observational and cannot establish causality between feedback and status. Third, status is binary and may omit nuance (e.g., recently lapsed vs. long-dormant). Fourth, open-ended comments were not modeled as a formal text-mining predictor. Fifth, the documented scale direction conflicts with comment valence, so scale documentation should be verified before executive use of the KPI.

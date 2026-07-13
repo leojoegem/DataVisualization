@@ -1,0 +1,5 @@
+"Predictor","Term","Coefficient","OddsRatio","CI_Low","CI_High","PValue","Significant","IsLeadingKPI"
+"Food Quality","customerfeedback_foodquality",4.8579,128.7587,10.7043,1548.7946,0.000129182156377653,TRUE,TRUE
+"Price-to-Value","customerfeedback_pricetovalue",1.394,4.0308,0.7114,22.8387,0.115211174787593,FALSE,FALSE
+"Service Quality","customerfeedback_servicequality",0.4407,1.5538,0.3003,8.0401,0.599214334048952,FALSE,FALSE
+"Ambiance","customerfeedback_ambiance",0.3186,1.3751,0.2994,6.3154,0.682129155663351,FALSE,FALSE

@@ -1,0 +1,72 @@
+SIWAKA DISHES — LOGISTIC REGRESSION RESULTS
+===========================================
+
+Unit of analysis: Customer (N = 769 )
+Active: 385 | Dormant: 384 
+Feedback submissions (deduplicated): 5500 
+
+NOTE ON SCALE:
+Assignment text states 1=Excellent, 5=Poor. Open-ended comments
+indicate the opposite coding in the file (1=Poor, 5=Excellent).
+All interpretations below use the empirically validated coding.
+
+LEADING KPI (most significant multivariate predictor): Food Quality 
+Odds Ratio (Active): 128.7587 
+95% CI: [ 10.7043 , 1548.795 ]
+p-value: 0.0001292 
+AIC (multivariate): 170.75 
+
+VIF:
+   customerfeedback_foodquality customerfeedback_servicequality 
+                          28.13                           13.98 
+  customerfeedback_pricetovalue       customerfeedback_ambiance 
+                          16.70                           15.59 
+
+--- Univariate ---
+        Predictor                            Term Coefficient OddsRatio
+4        Ambiance       customerfeedback_ambiance    5.676587  291.9512
+2 Service Quality customerfeedback_servicequality    5.899631  364.9028
+3  Price-to-Value   customerfeedback_pricetovalue    6.176035  481.0808
+1    Food Quality    customerfeedback_foodquality    6.919307 1011.6183
+    CI_Low   CI_High  StdError        Z       PValue      AIC
+4 118.3121  720.4294 0.4608559 12.31749 7.293065e-35 236.7724
+2 139.2007  956.5616 0.4916999 11.99844 3.620610e-33 220.5746
+3 172.5046 1341.6379 0.5232806 11.80253 3.787517e-32 210.9520
+1 287.1175 3564.2959 0.6425706 10.76817 4.865980e-27 168.5240
+
+--- Multivariate ---
+
+Call:
+glm(formula = active ~ customerfeedback_foodquality + customerfeedback_servicequality + 
+    customerfeedback_pricetovalue + customerfeedback_ambiance, 
+    family = binomial(link = "logit"), data = customer_level)
+
+Coefficients:
+                                Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                     -20.3458     1.9067 -10.670  < 2e-16 ***
+customerfeedback_foodquality      4.8579     1.2691   3.828 0.000129 ***
+customerfeedback_servicequality   0.4407     0.8386   0.526 0.599214    
+customerfeedback_pricetovalue     1.3940     0.8850   1.575 0.115211    
+customerfeedback_ambiance         0.3186     0.7778   0.410 0.682129    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 1066.06  on 768  degrees of freedom
+Residual deviance:  160.75  on 764  degrees of freedom
+AIC: 170.75
+
+Number of Fisher Scoring iterations: 8
+
+
+--- Mean ratings by status ---
+  customer_statusText customerfeedback_foodquality
+1              Active                     3.723492
+2             Dormant                     2.136192
+  customerfeedback_servicequality customerfeedback_pricetovalue
+1                        3.709371                      3.707439
+2                        2.145924                      2.168981
+  customerfeedback_ambiance
+1                  3.702795
+2                  2.155823

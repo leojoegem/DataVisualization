@@ -1,0 +1,122 @@
+{
+  "n_feedback": 5500,
+  "n_customers": 769,
+  "n_active": 385,
+  "n_dormant": 384,
+  "leading_kpi": "Food Quality",
+  "leading_term": "customerfeedback_foodquality",
+  "leading_pbi_column": "FoodQuality",
+  "odds_ratio": 128.758653,
+  "ci_low": 10.704318,
+  "ci_high": 1548.794604,
+  "p_value": 0.000129,
+  "coefficient": 4.85794,
+  "model_aic": 170.747445,
+  "null_aic": 1068.059063,
+  "multivariate": [
+    {
+      "Predictor": "Food Quality",
+      "Term": "customerfeedback_foodquality",
+      "Coefficient": 4.8579,
+      "OddsRatio": 128.7587,
+      "CI_Low": 10.7043,
+      "CI_High": 1548.7946,
+      "PValue": 0.000129,
+      "IsLeadingKPI": true
+    },
+    {
+      "Predictor": "Price-to-Value",
+      "Term": "customerfeedback_pricetovalue",
+      "Coefficient": 1.394,
+      "OddsRatio": 4.0308,
+      "CI_Low": 0.7114,
+      "CI_High": 22.8387,
+      "PValue": 0.115211,
+      "IsLeadingKPI": false
+    },
+    {
+      "Predictor": "Service Quality",
+      "Term": "customerfeedback_servicequality",
+      "Coefficient": 0.4407,
+      "OddsRatio": 1.5538,
+      "CI_Low": 0.3003,
+      "CI_High": 8.0401,
+      "PValue": 0.599214,
+      "IsLeadingKPI": false
+    },
+    {
+      "Predictor": "Ambiance",
+      "Term": "customerfeedback_ambiance",
+      "Coefficient": 0.3186,
+      "OddsRatio": 1.3751,
+      "CI_Low": 0.2994,
+      "CI_High": 6.3154,
+      "PValue": 0.682129,
+      "IsLeadingKPI": false
+    }
+  ],
+  "univariate": [
+    {
+      "predictor": "customerfeedback_ambiance",
+      "estimate": 5.676587,
+      "odds_ratio": 291.951169,
+      "ci_low": 118.312056,
+      "ci_high": 720.429413,
+      "std_error": 0.460856,
+      "z_value": 12.317488,
+      "p_value": 7.293065e-35,
+      "aic": 236.772424
+    },
+    {
+      "predictor": "customerfeedback_servicequality",
+      "estimate": 5.899631,
+      "odds_ratio": 364.902832,
+      "ci_low": 139.200735,
+      "ci_high": 956.561595,
+      "std_error": 0.4917,
+      "z_value": 11.998439,
+      "p_value": 3.62061e-33,
+      "aic": 220.574605
+    },
+    {
+      "predictor": "customerfeedback_pricetovalue",
+      "estimate": 6.176035,
+      "odds_ratio": 481.080792,
+      "ci_low": 172.50462,
+      "ci_high": 1341.637855,
+      "std_error": 0.523281,
+      "z_value": 11.80253,
+      "p_value": 3.787517e-32,
+      "aic": 210.951951
+    },
+    {
+      "predictor": "customerfeedback_foodquality",
+      "estimate": 6.919307,
+      "odds_ratio": 1011.618302,
+      "ci_low": 287.117463,
+      "ci_high": 3564.295877,
+      "std_error": 0.642571,
+      "z_value": 10.768166,
+      "p_value": 4.86598e-27,
+      "aic": 168.523982
+    }
+  ],
+  "means_by_status": [
+    {
+      "customer_statusText": "Active",
+      "customerfeedback_foodquality": 3.723492,
+      "customerfeedback_servicequality": 3.709371,
+      "customerfeedback_pricetovalue": 3.707439,
+      "customerfeedback_ambiance": 3.702795
+    },
+    {
+      "customer_statusText": "Dormant",
+      "customerfeedback_foodquality": 2.136192,
+      "customerfeedback_servicequality": 2.145924,
+      "customerfeedback_pricetovalue": 2.168981,
+      "customerfeedback_ambiance": 2.155823
+    }
+  ],
+  "or_interpretation": "For each one-point increase on the Food Quality scale (where 1 = Excellent and 5 = Poor), the odds of a customer being Active multiply by 128.759 (95% CI [10.704, 1548.795]). Because the odds ratio is greater than 1, worse food quality ratings are associated with higher odds of remaining Active.",
+  "or_business": "Interpreted in business terms, a one-point change in food quality is associated with an estimated 12775.9% increase in the odds of Active status, holding the other feedback categories constant."
+}
